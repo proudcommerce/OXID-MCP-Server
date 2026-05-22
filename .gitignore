@@ -1,0 +1,12 @@
+# Projekt-spezifische Config (enthaelt absolute Pfade)
+pc-mcp-oxid.json
+
+# Interne Audit-Dokumente (Codex-/Claude-Reviews waehrend Entwicklung)
+review-codex.md
+review-*.md
+
+# OS / Editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
