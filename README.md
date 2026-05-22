@@ -1,4 +1,4 @@
-# pc-mcp-oxid
+# OXID MCP Server
 
 MCP-Server fuer OXID eShop 6.x. In Claude Code registriert kann Claude
 damit Artikel, Kategorien, Kunden und Bestellungen suchen, einzeln laden und
