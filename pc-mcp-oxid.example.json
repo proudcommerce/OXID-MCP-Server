@@ -6,7 +6,7 @@
 
   "_comments": {
     "oxid_source_path": "Absoluter Pfad zum OXID source/-Ordner (enthaelt bootstrap.php).",
-    "php_bin": "PHP-Binary. Muss mit der OXID-Version kompatibel sein (OXID 6.3 = PHP 7.4). Beispiele: 'php', 'ddev php', '/opt/homebrew/opt/php@7.4/bin/php'",
+    "php_bin": "PHP-Binary. Muss mit der OXID-Version kompatibel sein (OXID 6.3 = PHP 7.4, OXID 7.1 = PHP 8.1). Beispiele: 'php', 'ddev php', '/opt/homebrew/opt/php@7.4/bin/php', '/opt/homebrew/opt/php@8.1/bin/php'",
     "oxid_shop_id": "Shop-ID bei Multishop (EE). Bei CE immer 1.",
     "oxid_lang_id": "Default-Sprache (0 = erste Sprache aus Sprachliste)."
   }

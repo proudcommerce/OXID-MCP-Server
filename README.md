@@ -1,6 +1,6 @@
 # OXID MCP Server
 
-MCP-Server fuer OXID eShop 6.x. In Claude Code registriert kann Claude
+MCP-Server fuer OXID eShop 6 und 7. In Claude Code registriert kann Claude
 damit Artikel, Kategorien, Kunden und Bestellungen suchen, einzeln laden und
 auch anlegen oder aktualisieren — alles ueber die OXID-Model-API
 (oxArticle, oxCategory, oxUser, oxOrder).
@@ -45,7 +45,7 @@ Container-Pfade. Das bedeutet:
 
 ## Voraussetzungen
 
-- **PHP** kompatibel zur OXID-Version (OXID 6.3 → PHP 7.4).
+- **PHP** kompatibel zur OXID-Version (OXID 6.3 → PHP 7.4, OXID 7.1 → PHP 8.1).
 - **bash** fuer den `start.sh`-Launcher.
 - **python3** wird von `start.sh` zum Lesen der JSON-Config genutzt. Auf
   macOS/Linux standardmaessig vorhanden.
@@ -80,6 +80,15 @@ claude mcp add pc-mcp-oxid --scope user -- ~/.claude/mcp/pc-mcp-oxid/start.sh
 ```
 
 Beispiel ddev + OXID 6.3 / PHP 7.4:
+
+```json
+{
+  "oxid_source_path": "/Users/you/project/source",
+  "php_bin": "ddev php"
+}
+```
+
+Beispiel ddev + OXID 7.1 / PHP 8.1:
 
 ```json
 {

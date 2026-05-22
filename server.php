@@ -5,7 +5,7 @@
  * @author    Proud Commerce GmbH
  * @license   AGPL-3.0-or-later (siehe LICENSE im Repository-Root)
  *
- * Stdio JSON-RPC 2.0 Server fuer OXID eShop 6.x (MCP-Spec 2024-11-05).
+ * Stdio JSON-RPC 2.0 Server fuer OXID eShop 6.x und 7.x (MCP-Spec 2024-11-05).
  * Bootstrapped das OXID-Framework in-process und stellt Lese-/Schreib-Zugriff
  * auf Artikel, Kategorien, Kunden und Bestellungen ueber die OXID-Model-API
  * bereit. Reines PHP, keine externen Dependencies.
